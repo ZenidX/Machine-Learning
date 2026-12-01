@@ -384,6 +384,18 @@ export default function BlocSupervisat() {
       <Pas id="prova" num={4} titol="Prova" color={C} subtitol="La Pp2 (dimarts 1 de desembre): manejar les dades, entrenar models de classificació o de regressió i comprovar-los amb un examen." />
       <Seccio icona={ClipboardCheck} color={C}>
         <ProvaBloc bloc={2} color={C} />
+        <a
+          href="https://colab.research.google.com/github/ZenidX/Machine-Learning/blob/main/Machine%20Learning/05_proves/Pp2.ipynb"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="mt-4 inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-600 text-white text-sm font-medium hover:bg-emerald-700"
+        >
+          <ClipboardCheck className="w-4 h-4" /> Obre la Pp2 a Colab · lliurament al Moodle
+        </a>
+        <p className="text-xs text-gray-600 mt-2">
+          A Colab: <strong>Fitxer → Desa una còpia a Drive</strong> abans de començar. Per lliurar:{" "}
+          <strong>Fitxer → Baixa → Baixa el fitxer .ipynb</strong> i puja'l a la tasca Pp2 del Moodle, fins a les 20:00.
+        </p>
         <div className="mt-4">
           <ActivitatsBloc bloc={2} />
         </div>
