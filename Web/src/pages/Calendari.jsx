@@ -221,7 +221,7 @@ export default function Calendari() {
               Pp3: "Pots treballar sense enganyar-te? Aquí no es mesura l'exactitud, es mesura si el número és honest.",
               Pp4: "L'agent que has entrenat, i saber explicar per què l'has fet així.",
             };
-            const dates = { Pp1: "27 d'octubre", Pp2: "1 de desembre", Pp3: "21 de desembre", Pp4: "2 de febrer" };
+            const dates = { Pp1: "27 d'octubre", Pp2: "14 de desembre", Pp3: "21 de desembre", Pp4: "2 de febrer" };
             return (
               <Link key={b.prova} to={b.ruta} className="border border-gray-200 rounded-lg p-3 hover:border-indigo-200 hover:bg-indigo-50/40">
                 <p className="font-medium text-gray-900 text-sm">

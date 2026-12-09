@@ -187,7 +187,7 @@ export default function BlocSupervisat() {
     <div className="space-y-8">
       <CapcaleraBloc num={2} icona={Brain} color={C}>
         Cinc models supervisats amb scikit-learn, i cadascun baixat fins a la fórmula que el fa
-        funcionar. És el cor del curs. Acaba amb la prova pràctica 2, l'1 de desembre.
+        funcionar. És el cor del curs. Acaba amb la prova pràctica 2, que es lliura fins al dilluns 14 de desembre.
       </CapcaleraBloc>
 
       <PassosBloc color={C} />
@@ -381,7 +381,7 @@ export default function BlocSupervisat() {
       </Seccio>
 
       {/* ---------- 4 · Prova ---------- */}
-      <Pas id="prova" num={4} titol="Prova" color={C} subtitol="La Pp2 (dimarts 1 de desembre): manejar les dades, entrenar models de classificació o de regressió i comprovar-los amb un examen." />
+      <Pas id="prova" num={4} titol="Prova" color={C} subtitol="La Pp2 (començada a classe l'1 de desembre; lliurament fins al dilluns 14 de desembre a les 20:00): manejar les dades, entrenar models de classificació o de regressió i comprovar-los amb un examen." />
       <Seccio icona={ClipboardCheck} color={C}>
         <ProvaBloc bloc={2} color={C} />
         <a
@@ -394,7 +394,7 @@ export default function BlocSupervisat() {
         </a>
         <p className="text-xs text-gray-600 mt-2">
           A Colab: <strong>Fitxer → Desa una còpia a Drive</strong> abans de començar. Per lliurar:{" "}
-          <strong>Fitxer → Baixa → Baixa el fitxer .ipynb</strong> i puja'l a la tasca Pp2 del Moodle, fins a les 20:00.
+          <strong>Fitxer → Baixa → Baixa el fitxer .ipynb</strong> i puja'l a la tasca Pp2 del Moodle, fins al dilluns 14 de desembre a les 20:00. Fins aleshores el pots tornar a pujar.
         </p>
         <div className="mt-4">
           <ActivitatsBloc bloc={2} />
